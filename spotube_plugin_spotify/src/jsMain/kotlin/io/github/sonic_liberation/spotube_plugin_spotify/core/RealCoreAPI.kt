@@ -230,7 +230,6 @@ class RealCoreAPI(
 
         console.log("Requesting token with URL: $accessTokenUrl")
         console.log("Requesting token with User-Agent: $userAgent")
-        console.log("Requesting token with sp_dc: $spDc")
 
         return client.get {
             url(accessTokenUrl)
@@ -290,7 +289,7 @@ class RealCoreAPI(
 
 
     companion object {
-        private const val GITHUB_REPO = "sonic-liberation/spotube-plugin-spotify"
+        private const val GITHUB_REPO = "durkimat/spotube-plugin-spotify"
 
         private val exp = Regex(
             """^https://accounts\.spotify\.com/[^/]+/status($|\?.*)$"""

@@ -1,3 +1,7 @@
+> **SpottyFly's copy**, changed from [sonic-liberation/spotube-plugin-spotify](https://github.com/sonic-liberation/spotube-plugin-spotify)
+> 1.1.0 on 30 December 2026: removing songs from a playlist now works, the session cookie is no longer written to
+> the log, and updates are looked for here. AGPL-3.0 or later, as before.
+
 # Unofficial Spotify plugin for Spotube
 
 Spotify metadata plugin for [Spotube](https://spotube.cc)
